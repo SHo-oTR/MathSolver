@@ -10,6 +10,4 @@ Mathematics Problems I Have Solved:
 8. [Yang–Mills Varlık ve Kütle Boşluğu](https://github.com/SHo-oTR/MathSolver/blob/main/08_yang_mills_dogrulama.md)
 9. [Hodge Sanısı](https://github.com/SHo-oTR/MathSolver/blob/main/09_hodge_sanisi_dogrulama.md)
 10. [Legendre Sanısı](https://github.com/SHo-oTR/MathSolver/blob/main/10_legendre_sanisi_dogrulama.md)
-.
-.
-.
+    to be continued...
